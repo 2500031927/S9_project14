@@ -1,0 +1,131 @@
+/* ===== Root & Page ===== */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-family: 'Poppins', Arial, sans-serif;
+  background-color: #fef9f9; /* Soft cream */
+  color: #444;
+}
+
+h2 {
+  text-align: center;
+  color: #ff9ecb; /* Cute pink */
+  margin-bottom: 25px;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+/* ===== Logo Animations ===== */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #ff9ecbaa);
+}
+
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+/* ===== Cards ===== */
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* ===== Table Styling ===== */
+table {
+  width: 95%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+thead {
+  background: linear-gradient(90deg, #ffd1dc, #ffe6f0); /* Soft pink gradient */
+  color: #6b3a71; /* Elegant dark purple */
+}
+
+thead th {
+  padding: 14px;
+  text-align: center;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #fff7fb; /* Soft pink-white */
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #f0f8ff; /* Soft baby blue */
+}
+
+tbody tr:hover {
+  background-color: #ffe4f5; /* Gentle hover */
+  transform: scale(1.01);
+  transition: all 0.2s;
+}
+
+tbody td {
+  padding: 10px;
+  text-align: center;
+  font-size: 0.95rem;
+  border-bottom: 1px solid #eee;
+  border-radius: 4px;
+}
+
+img {
+  border-radius: 8px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+img:hover {
+  transform: scale(1.15);
+  box-shadow: 0 6px 18px rgba(255, 158, 203, 0.3);
+}
+
+/* Cute Return & Shipping badges */
+td:nth-child(5) {
+  font-weight: 500;
+  color: #fff;
+  background-color: #ffb6c1; /* Light pink */
+  border-radius: 8px;
+  padding: 5px 10px;
+}
+
+td:nth-child(6) {
+  font-weight: 500;
+  color: #fff;
+  background-color: #a0d8ef; /* Light blue */
+  border-radius: 8px;
+  padding: 5px 10px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
